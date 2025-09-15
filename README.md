@@ -115,5 +115,3 @@ For GUI programs (`Calculator.java` & `User.java`), ensure you have a graphical 
 This repository is for educational purposes and personal experimentation.
 
 ---
-
-Feel free to modify or expand this README as you add more experiments!
